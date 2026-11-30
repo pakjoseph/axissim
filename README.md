@@ -35,6 +35,8 @@ AxisSim is a configurable discrete-event simulator for a **hypothetical Physical
 
 The project is an independent architecture-exploration tool. Its arithmetic-energy scale is a hypothetical parameter inspired by public discussion of lower-power arithmetic; it does not model or disclose any proprietary implementation.
 
+See the [research capability and evidence map](docs/research-capability-map.md) for the questions current models can support and their validation boundaries. The [M9.0 closure](docs/architecture/M9_0_SHARED_MEMORY_QOS_CLOSURE.md) records why a new shared-memory QoS model is not justified by current workload evidence.
+
 ```mermaid
 flowchart LR
     Camera[Camera frame] --> DMA[DMA + shared DRAM]
