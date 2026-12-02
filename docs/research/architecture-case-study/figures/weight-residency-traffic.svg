@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+<title>Weight residency and logical traffic</title>
+<desc>First-frame and steady-state per-unit logical DRAM payload ledgers for the M8.0 MNIST-12 finite run.</desc>
+<metadata id="case-study-data">{"figure":"logical traffic by first and steady-state accounting unit","source_m8_manifest_sha256":"d48ca46fc9a68f5ca1e75f094434f2aa558b6190905660640174b9cc7e6eaf7f","source_study_json_sha256":"511872a288f159e5adaa2efc986bbebe21284c1b3cb0fe3ffa16e3c4234eab08","unit":"bytes per modeled work unit","values":[{"color":"#315a72","first":290176,"label":"No residency","series":"No persistent residency","steady":290176},{"color":"#2a806f","first":290176,"label":"Persistent","series":"Persistent residency","steady":276576}]}</metadata>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="520.0" y="42.0" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#24323a" text-anchor="middle" >Weight residency reduces modeled logical traffic</text>
+<text x="520.0" y="72.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#51626c" text-anchor="middle" >M8.0 MNIST-12 · 30-frame finite run · 13,600 B resident weight set</text>
+<line x1="115" y1="430.0" x2="995" y2="430.0" stroke="#dce3e7" stroke-width="1"/>
+<text x="103.0" y="435.0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >0</text>
+<line x1="115" y1="361.2" x2="995" y2="361.2" stroke="#dce3e7" stroke-width="1"/>
+<text x="103.0" y="366.2" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >80,000</text>
+<line x1="115" y1="292.5" x2="995" y2="292.5" stroke="#dce3e7" stroke-width="1"/>
+<text x="103.0" y="297.5" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >160,000</text>
+<line x1="115" y1="223.8" x2="995" y2="223.8" stroke="#dce3e7" stroke-width="1"/>
+<text x="103.0" y="228.8" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >240,000</text>
+<line x1="115" y1="155.0" x2="995" y2="155.0" stroke="#dce3e7" stroke-width="1"/>
+<text x="103.0" y="160.0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >320,000</text>
+<line x1="115" y1="155" x2="115" y2="430" stroke="#63737c" stroke-width="1.5"/>
+<line x1="115" y1="430" x2="995" y2="430" stroke="#63737c" stroke-width="1.5"/>
+<text x="32.0" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#40545f" text-anchor="middle" transform="rotate(-90 32 292.5)">Logical DRAM payload (bytes)</text>
+<rect x="226" y="180.6" width="94" height="249.4" rx="3" fill="#315a72" data-series="No persistent residency" data-value="290176" data-category="0"/>
+<text x="273.0" y="171.6" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#315a72" text-anchor="middle" >290,176</text>
+<rect x="626" y="180.6" width="94" height="249.4" rx="3" fill="#315a72" data-series="No persistent residency" data-value="290176" data-category="1"/>
+<text x="673.0" y="171.6" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#315a72" text-anchor="middle" >290,176</text>
+<rect x="350" y="180.6" width="94" height="249.4" rx="3" fill="#2a806f" data-series="Persistent residency" data-value="290176" data-category="0"/>
+<text x="397.0" y="171.6" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#2a806f" text-anchor="middle" >290,176</text>
+<rect x="750" y="192.3" width="94" height="237.7" rx="3" fill="#2a806f" data-series="Persistent residency" data-value="276576" data-category="1"/>
+<text x="797.0" y="183.3" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#2a806f" text-anchor="middle" >276,576</text>
+<text x="350.0" y="460.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#24323a" text-anchor="middle" >First-frame ledger</text>
+<text x="750.0" y="460.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#24323a" text-anchor="middle" >Steady-state per-unit ledger</text>
+<rect x="305" y="493" width="16" height="16" rx="2" fill="#315a72"/>
+<text x="331.0" y="507.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#24323a" text-anchor="start" >No persistent residency</text>
+<rect x="560" y="493" width="16" height="16" rx="2" fill="#2a806f"/>
+<text x="586.0" y="507.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#24323a" text-anchor="start" >Persistent residency</text>
+<text x="520.0" y="545.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#24323a" text-anchor="middle" >30-frame logical total: 8,705,280 B → 8,310,880 B (394,400 B lower)</text>
+<text x="520.0" y="578.0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#596a73" text-anchor="middle" >Steady-state is a C++ aggregate per-unit ledger, not a frame-indexed physical transfer trace.</text>
+</svg>
