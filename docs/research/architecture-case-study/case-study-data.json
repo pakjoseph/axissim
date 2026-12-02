@@ -1,0 +1,781 @@
+{
+  "m6_3d": {
+    "canonical_artifact_count": 60,
+    "canonical_artifact_manifest_sha256": "d46b861e7efaa3a8cc52e0893e7b4015c3eb1621bc99bef2a4db67ef9e091c77",
+    "complete_pairs": 24,
+    "cpp_build_configuration": "unknown",
+    "cpp_compiler_id": "unknown",
+    "cpp_compiler_version": "unknown",
+    "cpp_executable_sha256": "ce13b75a5a4884be18d618fca3a920a905ade99fed7c2cc18f717a8fadd31dc1",
+    "cpp_source_revision": "unknown",
+    "hypotheses": [
+      {
+        "completed_comparisons": 24,
+        "id": "H1",
+        "status": "criterion_met"
+      },
+      {
+        "completed_comparisons": 24,
+        "id": "H2",
+        "status": "criterion_met"
+      },
+      {
+        "completed_comparisons": 24,
+        "id": "H3",
+        "status": "criterion_met"
+      },
+      {
+        "completed_comparisons": 24,
+        "id": "H4",
+        "status": "criterion_met"
+      },
+      {
+        "completed_comparisons": 24,
+        "id": "H5",
+        "status": "criterion_met"
+      }
+    ],
+    "m6_3c_reference": {
+      "bundle_tar_sha256": "6e7c5733ce069de7d169ad3cc0ffdbcf86fea458325efab69a345ec232281f42",
+      "canonical_artifact_manifest_sha256": "490c6623867b7adf9c3f0e3db7ff5d7a78341e24286eab06e572ccac6b7c0401",
+      "manifest_id": "d570caccdfc4f7b0136fe6b1ab7db512c00b182a80fe8b5b4a16353675754b07",
+      "source_revision": "b7ce0edfa2775487275abeff8e3db18fa52d97cf",
+      "study_label": "paired-gemm-v1",
+      "study_run_id": "308735741148488aa92cee059d241aa6430ff292d8ed385c3f23c59a05e31f0e"
+    },
+    "manifest_id": "70611b2901fa33abc2ca9fc57d53ba1220963a78c6d0f9190a3d606d52f18945",
+    "manifest_input_sha256": "478a6dffabb6a950211280aff5df03543e50425187e3aba44b4e020a4c56dde7",
+    "partial_p8_rows": [
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 8,
+            "logical_bytes": {
+              "a_read": 24,
+              "b_read": 40,
+              "c_write": 60,
+              "total": 124
+            },
+            "serialized_cycles": {
+              "compute": 8,
+              "read": 64,
+              "total": 132,
+              "write": 60
+            }
+          },
+          "rvv": {
+            "compute_cycles": 6,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 60,
+              "c_write": 60,
+              "total": 132
+            },
+            "serialized_cycles": {
+              "compute": 6,
+              "read": 72,
+              "total": 138,
+              "write": 60
+            }
+          }
+        },
+        "capacity_level": "p8",
+        "dimensions_m_n_k": [
+          3,
+          5,
+          2
+        ],
+        "mac_slots_per_cycle": 8,
+        "matrix_local_capacity_bytes": 44,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0",
+        "shape_id": "partial",
+        "tile_m_n_k": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 8,
+            "logical_bytes": {
+              "a_read": 24,
+              "b_read": 40,
+              "c_write": 60,
+              "total": 124
+            },
+            "serialized_cycles": {
+              "compute": 8,
+              "read": 72,
+              "total": 144,
+              "write": 64
+            }
+          },
+          "rvv": {
+            "compute_cycles": 6,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 60,
+              "c_write": 60,
+              "total": 132
+            },
+            "serialized_cycles": {
+              "compute": 6,
+              "read": 84,
+              "total": 153,
+              "write": 63
+            }
+          }
+        },
+        "capacity_level": "p8",
+        "dimensions_m_n_k": [
+          3,
+          5,
+          2
+        ],
+        "mac_slots_per_cycle": 8,
+        "matrix_local_capacity_bytes": 44,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_1",
+        "shape_id": "partial",
+        "tile_m_n_k": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 8,
+            "logical_bytes": {
+              "a_read": 24,
+              "b_read": 40,
+              "c_write": 60,
+              "total": 124
+            },
+            "serialized_cycles": {
+              "compute": 8,
+              "read": 1,
+              "total": 10,
+              "write": 1
+            }
+          },
+          "rvv": {
+            "compute_cycles": 6,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 60,
+              "c_write": 60,
+              "total": 132
+            },
+            "serialized_cycles": {
+              "compute": 6,
+              "read": 2,
+              "total": 9,
+              "write": 1
+            }
+          }
+        },
+        "capacity_level": "p8",
+        "dimensions_m_n_k": [
+          3,
+          5,
+          2
+        ],
+        "mac_slots_per_cycle": 8,
+        "matrix_local_capacity_bytes": 44,
+        "sensitivity_case_id": "bw_64e9_bytes_per_second_setup_0",
+        "shape_id": "partial",
+        "tile_m_n_k": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 8,
+            "logical_bytes": {
+              "a_read": 24,
+              "b_read": 40,
+              "c_write": 60,
+              "total": 124
+            },
+            "serialized_cycles": {
+              "compute": 8,
+              "read": 9,
+              "total": 22,
+              "write": 5
+            }
+          },
+          "rvv": {
+            "compute_cycles": 6,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 60,
+              "c_write": 60,
+              "total": 132
+            },
+            "serialized_cycles": {
+              "compute": 6,
+              "read": 14,
+              "total": 24,
+              "write": 4
+            }
+          }
+        },
+        "capacity_level": "p8",
+        "dimensions_m_n_k": [
+          3,
+          5,
+          2
+        ],
+        "mac_slots_per_cycle": 8,
+        "matrix_local_capacity_bytes": 44,
+        "sensitivity_case_id": "bw_64e9_bytes_per_second_setup_1",
+        "shape_id": "partial",
+        "tile_m_n_k": [
+          2,
+          3,
+          2
+        ]
+      }
+    ],
+    "primary_rows": [
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 16,
+            "logical_bytes": {
+              "a_read": 64,
+              "b_read": 64,
+              "c_write": 64,
+              "total": 192
+            },
+            "serialized_cycles": {
+              "compute": 16,
+              "read": 128,
+              "total": 208,
+              "write": 64
+            }
+          },
+          "rvv": {
+            "compute_cycles": 16,
+            "logical_bytes": {
+              "a_read": 32,
+              "b_read": 128,
+              "c_write": 64,
+              "total": 224
+            },
+            "serialized_cycles": {
+              "compute": 16,
+              "read": 160,
+              "total": 240,
+              "write": 64
+            }
+          }
+        },
+        "capacity_level": "p4",
+        "dimensions_m_n_k": [
+          4,
+          4,
+          4
+        ],
+        "mac_slots_per_cycle": 4,
+        "matrix_local_capacity_bytes": 32,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0",
+        "shape_id": "aligned",
+        "tile_m_n_k": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 16,
+            "logical_bytes": {
+              "a_read": 64,
+              "b_read": 64,
+              "c_write": 64,
+              "total": 192
+            },
+            "serialized_cycles": {
+              "compute": 16,
+              "read": 128,
+              "total": 208,
+              "write": 64
+            }
+          },
+          "rvv": {
+            "compute_cycles": 16,
+            "logical_bytes": {
+              "a_read": 32,
+              "b_read": 128,
+              "c_write": 64,
+              "total": 224
+            },
+            "serialized_cycles": {
+              "compute": 16,
+              "read": 160,
+              "total": 240,
+              "write": 64
+            }
+          }
+        },
+        "capacity_level": "p8",
+        "dimensions_m_n_k": [
+          4,
+          4,
+          4
+        ],
+        "mac_slots_per_cycle": 8,
+        "matrix_local_capacity_bytes": 32,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0",
+        "shape_id": "aligned",
+        "tile_m_n_k": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 10,
+            "logical_bytes": {
+              "a_read": 24,
+              "b_read": 40,
+              "c_write": 60,
+              "total": 124
+            },
+            "serialized_cycles": {
+              "compute": 10,
+              "read": 64,
+              "total": 134,
+              "write": 60
+            }
+          },
+          "rvv": {
+            "compute_cycles": 12,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 60,
+              "c_write": 60,
+              "total": 132
+            },
+            "serialized_cycles": {
+              "compute": 12,
+              "read": 72,
+              "total": 144,
+              "write": 60
+            }
+          }
+        },
+        "capacity_level": "p4",
+        "dimensions_m_n_k": [
+          3,
+          5,
+          2
+        ],
+        "mac_slots_per_cycle": 4,
+        "matrix_local_capacity_bytes": 44,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0",
+        "shape_id": "partial",
+        "tile_m_n_k": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 8,
+            "logical_bytes": {
+              "a_read": 24,
+              "b_read": 40,
+              "c_write": 60,
+              "total": 124
+            },
+            "serialized_cycles": {
+              "compute": 8,
+              "read": 64,
+              "total": 132,
+              "write": 60
+            }
+          },
+          "rvv": {
+            "compute_cycles": 6,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 60,
+              "c_write": 60,
+              "total": 132
+            },
+            "serialized_cycles": {
+              "compute": 6,
+              "read": 72,
+              "total": 138,
+              "write": 60
+            }
+          }
+        },
+        "capacity_level": "p8",
+        "dimensions_m_n_k": [
+          3,
+          5,
+          2
+        ],
+        "mac_slots_per_cycle": 8,
+        "matrix_local_capacity_bytes": 44,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0",
+        "shape_id": "partial",
+        "tile_m_n_k": [
+          2,
+          3,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 3,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 12,
+              "c_write": 16,
+              "total": 40
+            },
+            "serialized_cycles": {
+              "compute": 3,
+              "read": 24,
+              "total": 43,
+              "write": 16
+            }
+          },
+          "rvv": {
+            "compute_cycles": 6,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 24,
+              "c_write": 16,
+              "total": 52
+            },
+            "serialized_cycles": {
+              "compute": 6,
+              "read": 36,
+              "total": 58,
+              "write": 16
+            }
+          }
+        },
+        "capacity_level": "p4",
+        "dimensions_m_n_k": [
+          2,
+          2,
+          3
+        ],
+        "mac_slots_per_cycle": 4,
+        "matrix_local_capacity_bytes": 32,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0",
+        "shape_id": "tiny",
+        "tile_m_n_k": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "arms": {
+          "matrix": {
+            "compute_cycles": 3,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 12,
+              "c_write": 16,
+              "total": 40
+            },
+            "serialized_cycles": {
+              "compute": 3,
+              "read": 24,
+              "total": 43,
+              "write": 16
+            }
+          },
+          "rvv": {
+            "compute_cycles": 6,
+            "logical_bytes": {
+              "a_read": 12,
+              "b_read": 24,
+              "c_write": 16,
+              "total": 52
+            },
+            "serialized_cycles": {
+              "compute": 6,
+              "read": 36,
+              "total": 58,
+              "write": 16
+            }
+          }
+        },
+        "capacity_level": "p8",
+        "dimensions_m_n_k": [
+          2,
+          2,
+          3
+        ],
+        "mac_slots_per_cycle": 8,
+        "matrix_local_capacity_bytes": 32,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0",
+        "shape_id": "tiny",
+        "tile_m_n_k": [
+          2,
+          2,
+          2
+        ]
+      }
+    ],
+    "primary_sensitivity_id": "bw_1e9_bytes_per_second_setup_0",
+    "runner_source_sha256": "10a527d88a31e58e2915fa99be771c3c528515b834f64efd69e4e7c363016cea",
+    "sensitivity_cases": [
+      {
+        "bandwidth_bytes_per_second": 1000000000,
+        "batch_setup_cycles": 0,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_0"
+      },
+      {
+        "bandwidth_bytes_per_second": 64000000000,
+        "batch_setup_cycles": 0,
+        "sensitivity_case_id": "bw_64e9_bytes_per_second_setup_0"
+      },
+      {
+        "bandwidth_bytes_per_second": 1000000000,
+        "batch_setup_cycles": 1,
+        "sensitivity_case_id": "bw_1e9_bytes_per_second_setup_1"
+      },
+      {
+        "bandwidth_bytes_per_second": 64000000000,
+        "batch_setup_cycles": 1,
+        "sensitivity_case_id": "bw_64e9_bytes_per_second_setup_1"
+      }
+    ],
+    "source_revision": "71de48486734de77660e6c24c03fe1868306f6a6",
+    "study_label": "paired-gemm-serial-sensitivity-v1",
+    "study_run_id": "ea77f5bfbed46a146eb34af15e911626afc6294171c22e4b1470def86d789a81"
+  },
+  "m8_0": {
+    "architecture_controls": {
+      "capacity_negative_control_bytes": 8192,
+      "expected_persistent_operator_count": 2,
+      "expected_persistent_weight_bytes": 13600,
+      "no_residency_mapping": "configs/mappings/mnist12_baseline.json",
+      "persistent_mapping": "configs/mappings/mnist12_persistent_weights.json",
+      "weight_sram_capacity_bytes": 16384
+    },
+    "base_pair": {
+      "break_even_per_frame_uj": "0.216920",
+      "break_even_total_pj": "6507600.000000",
+      "break_even_total_uj": "6.507600",
+      "capacity_negative_control": {
+        "configured_capacity_bytes": 8192,
+        "process_return_code": 1,
+        "required_capacity_bytes": 13600,
+        "result_json_emitted": false,
+        "run_id": "capacity_negative_control",
+        "status": "rejected_as_expected",
+        "stderr": "error: Mapping-plan persistent weights require 13600 bytes of weight SRAM; configured capacity is 8192\n",
+        "trace_csv_emitted": false
+      },
+      "capacity_positive": 16384,
+      "dma_energy_saved_pj": "591600.0",
+      "dram_energy_saved_pj": "5916000.0",
+      "energy_calculation": {
+        "dma_coefficient_pj_per_byte": "1.5",
+        "dram_coefficient_pj_per_byte": "15.0",
+        "saved_logical_bytes": 394400,
+        "total_pj": "6507600.0"
+      },
+      "first_frame_logical_bytes": 290176,
+      "no_residency_deadline_misses": 0,
+      "no_residency_frames_completed": 30,
+      "no_residency_makespan_us": "966713.506800",
+      "no_residency_mean_latency_us": "56.419533",
+      "no_residency_p99_latency_us": "56.506800",
+      "no_residency_steady_unit_bytes": 290176,
+      "no_residency_total_logical_bytes": 8705280,
+      "resident_deadline_misses": 0,
+      "resident_frames_completed": 30,
+      "resident_makespan_us": "966712.826800",
+      "resident_mean_latency_us": "55.762200",
+      "resident_p99_latency_us": "56.200260",
+      "resident_steady_unit_bytes": 276576,
+      "resident_total_logical_bytes": 8310880,
+      "resident_weight_bytes": 13600,
+      "sensitivity": [
+        {
+          "break_even_per_completed_frame_uj": "0.216920",
+          "break_even_total_uj": "6.507600",
+          "case_id": "base",
+          "dma_byte_pj": "1.5",
+          "dram_byte_pj": "15.0"
+        },
+        {
+          "break_even_per_completed_frame_uj": "0.118320",
+          "break_even_total_uj": "3.549600",
+          "case_id": "dram_half",
+          "dma_byte_pj": "1.5",
+          "dram_byte_pj": "7.50"
+        },
+        {
+          "break_even_per_completed_frame_uj": "0.414120",
+          "break_even_total_uj": "12.423600",
+          "case_id": "dram_double",
+          "dma_byte_pj": "1.5",
+          "dram_byte_pj": "30.0"
+        },
+        {
+          "break_even_per_completed_frame_uj": "0.207060",
+          "break_even_total_uj": "6.211800",
+          "case_id": "dma_half",
+          "dma_byte_pj": "0.75",
+          "dram_byte_pj": "15.0"
+        },
+        {
+          "break_even_per_completed_frame_uj": "0.236640",
+          "break_even_total_uj": "7.099200",
+          "case_id": "dma_double",
+          "dma_byte_pj": "3.0",
+          "dram_byte_pj": "15.0"
+        }
+      ],
+      "steady_unit_bytes_saved": 13600,
+      "total_logical_bytes_saved": 394400
+    },
+    "checksum_manifest_sha256": "cb4c5f1de7cf5c64183a5559c702181ec291d08e3dd2aeab4642a2119b9457d8",
+    "compiler_id": "AppleClang",
+    "compiler_version": "21.0.0.21000401",
+    "configuration_input_hashes": {
+      "no_residency": [
+        {
+          "path": "mnist12_profiled.conf",
+          "role": "root_configuration",
+          "sha256": "1cef33ad9857ae82c0b16bf3e1d85a67355b7a785040cccc746bf4099f29e712",
+          "status": "hashed"
+        },
+        {
+          "path": "external/architecture.conf",
+          "role": "included_configuration",
+          "sha256": "7e57e69527d1c12e3cbdaf689d15dbbe722c6f7e2b718a78729c069404243b31",
+          "status": "hashed"
+        },
+        {
+          "path": "external/implementation.conf",
+          "role": "included_configuration",
+          "sha256": "422f2fb78bc6421ae84d7d4589b9cec322fdd2bcc0bb54b07859a7160d62fcda",
+          "status": "hashed"
+        },
+        {
+          "path": "external/energy.conf",
+          "role": "included_configuration",
+          "sha256": "48c94337ae9eb6e82b995c5e6c11276ad625e648ccf6e5d33de2ead715d30e3e",
+          "status": "hashed"
+        },
+        {
+          "path": "external/mnist12_profile.json",
+          "role": "workload_profile",
+          "sha256": "5eb88f191b418855274c699c88230e358a61f3cdcec1686bbf18d1c9cbc1eea1",
+          "status": "hashed"
+        },
+        {
+          "path": "external/mnist12_baseline.json",
+          "role": "mapping_plan",
+          "sha256": "298b2676e7067b3a1032994569581a4d347551171d9ceba3e5e701dfd91e24af",
+          "status": "hashed"
+        }
+      ],
+      "persistent_residency": [
+        {
+          "path": "mnist12_profiled.conf",
+          "role": "root_configuration",
+          "sha256": "1cef33ad9857ae82c0b16bf3e1d85a67355b7a785040cccc746bf4099f29e712",
+          "status": "hashed"
+        },
+        {
+          "path": "external/architecture.conf",
+          "role": "included_configuration",
+          "sha256": "7e57e69527d1c12e3cbdaf689d15dbbe722c6f7e2b718a78729c069404243b31",
+          "status": "hashed"
+        },
+        {
+          "path": "external/implementation.conf",
+          "role": "included_configuration",
+          "sha256": "422f2fb78bc6421ae84d7d4589b9cec322fdd2bcc0bb54b07859a7160d62fcda",
+          "status": "hashed"
+        },
+        {
+          "path": "external/energy.conf",
+          "role": "included_configuration",
+          "sha256": "48c94337ae9eb6e82b995c5e6c11276ad625e648ccf6e5d33de2ead715d30e3e",
+          "status": "hashed"
+        },
+        {
+          "path": "external/mnist12_profile.json",
+          "role": "workload_profile",
+          "sha256": "5eb88f191b418855274c699c88230e358a61f3cdcec1686bbf18d1c9cbc1eea1",
+          "status": "hashed"
+        },
+        {
+          "path": "external/mnist12_persistent_weights.json",
+          "role": "mapping_plan",
+          "sha256": "0aa99d4c0373c2128579b207ac5d1582de7726026b02a6624b3c90b3bc9bea2c",
+          "status": "hashed"
+        }
+      ]
+    },
+    "configured_model_parameters": {
+      "dma_byte_pj": 1.5,
+      "dma_double_buffering": 1,
+      "dma_setup_us": 3,
+      "dram_bandwidth_gbps": 20,
+      "dram_byte_pj": 15,
+      "npu_frequency_ghz": 1,
+      "npu_mac_pj": 0.2,
+      "npu_macs": 1024,
+      "npu_tile_k": 128,
+      "npu_tile_m": 64,
+      "npu_tile_n": 64,
+      "rvv_lanes": 8,
+      "rvv_sew_bits": 32,
+      "rvv_vlen_bits": 256,
+      "sram_capacity_bytes": 131072,
+      "vector_op_pj": 0.4
+    },
+    "executable_sha256": "c203d4fc9c2d7d905f4e02ae2dd2809ceb6f7c504ceca99e971532721a3d8d54",
+    "manifest_sha256": "d48ca46fc9a68f5ca1e75f094434f2aa558b6190905660640174b9cc7e6eaf7f",
+    "platform": "Darwin-arm64",
+    "source_revision": "3c76beb8c3665f9dd3efec9765fb8e1e581374a8",
+    "static_power_overrides_w": {
+      "dram_interface_static_power_w": "0",
+      "npu_static_power_per_mac_w": "0",
+      "rvv_static_power_per_lane_w": "0",
+      "sram_static_power_per_kib_w": "0",
+      "static_power_w": "0"
+    },
+    "study_artifact_sha256": "511872a288f159e5adaa2efc986bbebe21284c1b3cb0fe3ffa16e3c4234eab08",
+    "study_id": "mnist12_persistent_weight_residency_break_even",
+    "workload": {
+      "deadline_us": 33333,
+      "frame_period_us": 33333,
+      "frames": 30,
+      "measurement_protocol": "finite_completed_frames",
+      "profile": "reference_data/workloads/mnist12_profile.json",
+      "scenario_config": "configs/workloads/mnist12_profiled.conf"
+    }
+  },
+  "schema_id": "axissim.architecture-case-study-data",
+  "schema_version": 1
+}

@@ -37,6 +37,8 @@ The project is an independent architecture-exploration tool. Its arithmetic-ener
 
 See the [research capability and evidence map](docs/research-capability-map.md) for the questions current models can support and their validation boundaries. The [M9.0 closure](docs/architecture/M9_0_SHARED_MEMORY_QOS_CLOSURE.md) records why a new shared-memory QoS model is not justified by current workload evidence.
 
+The [M10.0 architecture case study](docs/research/architecture-case-study/M10_0_ARCHITECTURE_CASE_STUDY.md) walks through accepted GEMM mapping and weight-residency evidence, with reproducible artifacts and explicit model limits.
+
 ```mermaid
 flowchart LR
     Camera[Camera frame] --> DMA[DMA + shared DRAM]

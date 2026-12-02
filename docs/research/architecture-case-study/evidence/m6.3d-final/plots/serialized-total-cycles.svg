@@ -1,0 +1,142 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="760" viewBox="0 0 1240 760">
+<rect width="100%" height="100%" fill="#f7f4ed"/>
+<text x="28" y="34" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#202522">Serialized modeled total cycles by declared bandwidth</text>
+<text x="28" y="56" font-family="Arial,sans-serif" font-size="12" fill="#38413e">Discrete sensitivity endpoints; markers are not a continuous curve. Horizontal dashed lines are compute-only references.</text>
+<rect x="18" y="72" width="374" height="280" fill="none" stroke="#7c837d"/>
+<text x="30" y="94" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#202522">tiny / P4</text>
+<line x1="68" y1="108" x2="368" y2="108" stroke="#d1d4ce"/>
+<text x="61" y="112" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">72</text>
+<line x1="68" y1="178" x2="368" y2="178" stroke="#d1d4ce"/>
+<text x="61" y="182" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">48</text>
+<line x1="68" y1="248" x2="368" y2="248" stroke="#d1d4ce"/>
+<text x="61" y="252" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">24</text>
+<line x1="68" y1="318" x2="368" y2="318" stroke="#d1d4ce"/>
+<text x="61" y="322" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">0</text>
+<line x1="68" y1="300" x2="368" y2="300" stroke="#d65f3c" stroke-dasharray="5,4" opacity="0.65"/>
+<line x1="68" y1="309" x2="368" y2="309" stroke="#287f86" stroke-dasharray="5,4" opacity="0.65"/>
+<circle cx="143" cy="149" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 rvv: 58 modeled serial cycles</title></circle>
+<circle cx="143" cy="193" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 matrix: 43 modeled serial cycles</title></circle>
+<circle cx="293" cy="295" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 rvv: 8 modeled serial cycles</title></circle>
+<circle cx="293" cy="303" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 matrix: 5 modeled serial cycles</title></circle>
+<circle cx="143" cy="108" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 rvv: 72 modeled serial cycles</title></circle>
+<circle cx="143" cy="178" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 matrix: 48 modeled serial cycles</title></circle>
+<circle cx="293" cy="254" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 rvv: 22 modeled serial cycles</title></circle>
+<circle cx="293" cy="289" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 matrix: 10 modeled serial cycles</title></circle>
+<text x="143" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">1 GB/s</text>
+<text x="293" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">64 GB/s</text>
+<rect x="408" y="72" width="374" height="280" fill="none" stroke="#7c837d"/>
+<text x="420" y="94" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#202522">tiny / P8</text>
+<line x1="458" y1="108" x2="758" y2="108" stroke="#d1d4ce"/>
+<text x="451" y="112" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">72</text>
+<line x1="458" y1="178" x2="758" y2="178" stroke="#d1d4ce"/>
+<text x="451" y="182" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">48</text>
+<line x1="458" y1="248" x2="758" y2="248" stroke="#d1d4ce"/>
+<text x="451" y="252" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">24</text>
+<line x1="458" y1="318" x2="758" y2="318" stroke="#d1d4ce"/>
+<text x="451" y="322" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">0</text>
+<line x1="458" y1="300" x2="758" y2="300" stroke="#d65f3c" stroke-dasharray="5,4" opacity="0.65"/>
+<line x1="458" y1="309" x2="758" y2="309" stroke="#287f86" stroke-dasharray="5,4" opacity="0.65"/>
+<circle cx="533" cy="149" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 rvv: 58 modeled serial cycles</title></circle>
+<circle cx="533" cy="193" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 matrix: 43 modeled serial cycles</title></circle>
+<circle cx="683" cy="295" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 rvv: 8 modeled serial cycles</title></circle>
+<circle cx="683" cy="303" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 matrix: 5 modeled serial cycles</title></circle>
+<circle cx="533" cy="108" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 rvv: 72 modeled serial cycles</title></circle>
+<circle cx="533" cy="178" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 matrix: 48 modeled serial cycles</title></circle>
+<circle cx="683" cy="254" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 rvv: 22 modeled serial cycles</title></circle>
+<circle cx="683" cy="289" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 matrix: 10 modeled serial cycles</title></circle>
+<text x="533" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">1 GB/s</text>
+<text x="683" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">64 GB/s</text>
+<rect x="798" y="72" width="374" height="280" fill="none" stroke="#7c837d"/>
+<text x="810" y="94" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#202522">aligned / P4</text>
+<line x1="848" y1="108" x2="1148" y2="108" stroke="#d1d4ce"/>
+<text x="841" y="112" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">276</text>
+<line x1="848" y1="178" x2="1148" y2="178" stroke="#d1d4ce"/>
+<text x="841" y="182" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">184</text>
+<line x1="848" y1="248" x2="1148" y2="248" stroke="#d1d4ce"/>
+<text x="841" y="252" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">92</text>
+<line x1="848" y1="318" x2="1148" y2="318" stroke="#d1d4ce"/>
+<text x="841" y="322" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">0</text>
+<line x1="848" y1="306" x2="1148" y2="306" stroke="#d65f3c" stroke-dasharray="5,4" opacity="0.65"/>
+<line x1="848" y1="306" x2="1148" y2="306" stroke="#287f86" stroke-dasharray="5,4" opacity="0.65"/>
+<circle cx="923" cy="135" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 rvv: 240 modeled serial cycles</title></circle>
+<circle cx="923" cy="160" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 matrix: 208 modeled serial cycles</title></circle>
+<circle cx="1073" cy="303" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 rvv: 20 modeled serial cycles</title></circle>
+<circle cx="1073" cy="304" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 matrix: 19 modeled serial cycles</title></circle>
+<circle cx="923" cy="108" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 rvv: 276 modeled serial cycles</title></circle>
+<circle cx="923" cy="145" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 matrix: 228 modeled serial cycles</title></circle>
+<circle cx="1073" cy="275" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 rvv: 56 modeled serial cycles</title></circle>
+<circle cx="1073" cy="288" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 matrix: 39 modeled serial cycles</title></circle>
+<text x="923" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">1 GB/s</text>
+<text x="1073" y="336" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">64 GB/s</text>
+<rect x="18" y="382" width="374" height="280" fill="none" stroke="#7c837d"/>
+<text x="30" y="404" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#202522">aligned / P8</text>
+<line x1="68" y1="418" x2="368" y2="418" stroke="#d1d4ce"/>
+<text x="61" y="422" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">276</text>
+<line x1="68" y1="488" x2="368" y2="488" stroke="#d1d4ce"/>
+<text x="61" y="492" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">184</text>
+<line x1="68" y1="558" x2="368" y2="558" stroke="#d1d4ce"/>
+<text x="61" y="562" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">92</text>
+<line x1="68" y1="628" x2="368" y2="628" stroke="#d1d4ce"/>
+<text x="61" y="632" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">0</text>
+<line x1="68" y1="616" x2="368" y2="616" stroke="#d65f3c" stroke-dasharray="5,4" opacity="0.65"/>
+<line x1="68" y1="616" x2="368" y2="616" stroke="#287f86" stroke-dasharray="5,4" opacity="0.65"/>
+<circle cx="143" cy="445" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 rvv: 240 modeled serial cycles</title></circle>
+<circle cx="143" cy="470" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 matrix: 208 modeled serial cycles</title></circle>
+<circle cx="293" cy="613" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 rvv: 20 modeled serial cycles</title></circle>
+<circle cx="293" cy="614" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 matrix: 19 modeled serial cycles</title></circle>
+<circle cx="143" cy="418" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 rvv: 276 modeled serial cycles</title></circle>
+<circle cx="143" cy="455" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 matrix: 228 modeled serial cycles</title></circle>
+<circle cx="293" cy="585" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 rvv: 56 modeled serial cycles</title></circle>
+<circle cx="293" cy="598" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 matrix: 39 modeled serial cycles</title></circle>
+<text x="143" y="646" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">1 GB/s</text>
+<text x="293" y="646" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">64 GB/s</text>
+<rect x="408" y="382" width="374" height="280" fill="none" stroke="#7c837d"/>
+<text x="420" y="404" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#202522">partial / P4</text>
+<line x1="458" y1="418" x2="758" y2="418" stroke="#d1d4ce"/>
+<text x="451" y="422" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">159</text>
+<line x1="458" y1="488" x2="758" y2="488" stroke="#d1d4ce"/>
+<text x="451" y="492" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">106</text>
+<line x1="458" y1="558" x2="758" y2="558" stroke="#d1d4ce"/>
+<text x="451" y="562" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">53</text>
+<line x1="458" y1="628" x2="758" y2="628" stroke="#d1d4ce"/>
+<text x="451" y="632" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">0</text>
+<line x1="458" y1="612" x2="758" y2="612" stroke="#d65f3c" stroke-dasharray="5,4" opacity="0.65"/>
+<line x1="458" y1="615" x2="758" y2="615" stroke="#287f86" stroke-dasharray="5,4" opacity="0.65"/>
+<circle cx="533" cy="438" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 rvv: 144 modeled serial cycles</title></circle>
+<circle cx="533" cy="451" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 matrix: 134 modeled serial cycles</title></circle>
+<circle cx="683" cy="608" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 rvv: 15 modeled serial cycles</title></circle>
+<circle cx="683" cy="612" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 matrix: 12 modeled serial cycles</title></circle>
+<circle cx="533" cy="418" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 rvv: 159 modeled serial cycles</title></circle>
+<circle cx="533" cy="435" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 matrix: 146 modeled serial cycles</title></circle>
+<circle cx="683" cy="588" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 rvv: 30 modeled serial cycles</title></circle>
+<circle cx="683" cy="596" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 matrix: 24 modeled serial cycles</title></circle>
+<text x="533" y="646" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">1 GB/s</text>
+<text x="683" y="646" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">64 GB/s</text>
+<rect x="798" y="382" width="374" height="280" fill="none" stroke="#7c837d"/>
+<text x="810" y="404" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#202522">partial / P8</text>
+<line x1="848" y1="418" x2="1148" y2="418" stroke="#d1d4ce"/>
+<text x="841" y="422" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">153</text>
+<line x1="848" y1="488" x2="1148" y2="488" stroke="#d1d4ce"/>
+<text x="841" y="492" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">102</text>
+<line x1="848" y1="558" x2="1148" y2="558" stroke="#d1d4ce"/>
+<text x="841" y="562" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">51</text>
+<line x1="848" y1="628" x2="1148" y2="628" stroke="#d1d4ce"/>
+<text x="841" y="632" text-anchor="end" font-family="Arial,sans-serif" font-size="9" fill="#38413e">0</text>
+<line x1="848" y1="620" x2="1148" y2="620" stroke="#d65f3c" stroke-dasharray="5,4" opacity="0.65"/>
+<line x1="848" y1="617" x2="1148" y2="617" stroke="#287f86" stroke-dasharray="5,4" opacity="0.65"/>
+<circle cx="923" cy="439" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 rvv: 138 modeled serial cycles</title></circle>
+<circle cx="923" cy="447" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_0 matrix: 132 modeled serial cycles</title></circle>
+<circle cx="1073" cy="616" r="5" fill="#d65f3c" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 rvv: 9 modeled serial cycles</title></circle>
+<circle cx="1073" cy="614" r="5" fill="#287f86" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_0 matrix: 10 modeled serial cycles</title></circle>
+<circle cx="923" cy="418" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 rvv: 153 modeled serial cycles</title></circle>
+<circle cx="923" cy="430" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_1e9_bytes_per_second_setup_1 matrix: 144 modeled serial cycles</title></circle>
+<circle cx="1073" cy="595" r="5" fill="#b83f2d" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 rvv: 24 modeled serial cycles</title></circle>
+<circle cx="1073" cy="598" r="5" fill="#165967" stroke="#202522" stroke-width="0.6"><title>bw_64e9_bytes_per_second_setup_1 matrix: 22 modeled serial cycles</title></circle>
+<text x="923" y="646" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">1 GB/s</text>
+<text x="1073" y="646" text-anchor="middle" font-family="Arial,sans-serif" font-size="10" fill="#202522">64 GB/s</text>
+<circle cx="32" cy="720" r="5" fill="#d65f3c"/><text x="44" y="724" font-family="Arial,sans-serif" font-size="11" fill="#202522">RVV setup 0 cycles/batch</text>
+<circle cx="222" cy="720" r="5" fill="#287f86"/><text x="234" y="724" font-family="Arial,sans-serif" font-size="11" fill="#202522">Matrix setup 0 cycles/batch</text>
+<circle cx="412" cy="720" r="5" fill="#b83f2d"/><text x="424" y="724" font-family="Arial,sans-serif" font-size="11" fill="#202522">RVV setup 1 cycle/batch</text>
+<circle cx="602" cy="720" r="5" fill="#165967"/><text x="614" y="724" font-family="Arial,sans-serif" font-size="11" fill="#202522">Matrix setup 1 cycle/batch</text>
+<text x="820" y="724" font-family="Arial,sans-serif" font-size="11" fill="#202522">Dashed lines: compute-only reference for each mapping. All values are modeled serial cycles, not latency.</text>
+</svg>

@@ -1,0 +1,267 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="820" viewBox="0 0 1240 820">
+<rect width="100%" height="100%" fill="#f7f4ed"/>
+<text x="26" y="32" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#202522">Serialized cycle component breakdown</text>
+<text x="26" y="52" font-family="Arial,sans-serif" font-size="12" fill="#38413e">Modeled read service + compute + write service; bandwidth uses decimal GB/s and setup is cycles/batch.</text>
+<rect x="10" y="68" width="390" height="330" fill="none" stroke="#7c837d"/>
+<text x="20" y="89" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#202522">tiny / P4</text>
+<line x1="46" y1="102" x2="392" y2="102" stroke="#d1d4ce"/>
+<text x="41" y="105" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">72</text>
+<line x1="46" y1="185" x2="392" y2="185" stroke="#d1d4ce"/>
+<text x="41" y="188" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">48</text>
+<line x1="46" y1="269" x2="392" y2="269" stroke="#d1d4ce"/>
+<text x="41" y="272" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">24</text>
+<line x1="46" y1="352" x2="392" y2="352" stroke="#d1d4ce"/>
+<text x="41" y="355" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">0</text>
+<rect x="59" y="227" width="23" height="125" fill="#d89b35"><title>rvv read: 36 cycles</title></rect>
+<rect x="59" y="206" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="59" y="150" width="23" height="56" fill="#6b87ba"><title>rvv write: 16 cycles</title></rect>
+<rect x="90" y="269" width="23" height="83" fill="#d89b35"><title>matrix read: 24 cycles</title></rect>
+<rect x="90" y="259" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="90" y="203" width="23" height="56" fill="#6b87ba"><title>matrix write: 16 cycles</title></rect>
+<text x="86" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="86" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="141" y="349" width="23" height="3" fill="#d89b35"><title>rvv read: 1 cycles</title></rect>
+<rect x="141" y="328" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="141" y="325" width="23" height="3" fill="#6b87ba"><title>rvv write: 1 cycles</title></rect>
+<rect x="172" y="349" width="23" height="3" fill="#d89b35"><title>matrix read: 1 cycles</title></rect>
+<rect x="172" y="339" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="172" y="336" width="23" height="3" fill="#6b87ba"><title>matrix write: 1 cycles</title></rect>
+<text x="168" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="168" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="223" y="185" width="23" height="167" fill="#d89b35"><title>rvv read: 48 cycles</title></rect>
+<rect x="223" y="164" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="223" y="102" width="23" height="62" fill="#6b87ba"><title>rvv write: 18 cycles</title></rect>
+<rect x="254" y="255" width="23" height="97" fill="#d89b35"><title>matrix read: 28 cycles</title></rect>
+<rect x="254" y="245" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="254" y="186" width="23" height="59" fill="#6b87ba"><title>matrix write: 17 cycles</title></rect>
+<text x="250" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="250" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<rect x="305" y="307" width="23" height="45" fill="#d89b35"><title>rvv read: 13 cycles</title></rect>
+<rect x="305" y="286" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="305" y="276" width="23" height="10" fill="#6b87ba"><title>rvv write: 3 cycles</title></rect>
+<rect x="336" y="335" width="23" height="17" fill="#d89b35"><title>matrix read: 5 cycles</title></rect>
+<rect x="336" y="325" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="336" y="318" width="23" height="7" fill="#6b87ba"><title>matrix write: 2 cycles</title></rect>
+<text x="332" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="332" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<text x="59" y="384" font-family="Arial,sans-serif" font-size="8" fill="#38413e">RVV / Matrix bars per condition</text>
+<rect x="410" y="68" width="390" height="330" fill="none" stroke="#7c837d"/>
+<text x="420" y="89" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#202522">tiny / P8</text>
+<line x1="446" y1="102" x2="792" y2="102" stroke="#d1d4ce"/>
+<text x="441" y="105" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">72</text>
+<line x1="446" y1="185" x2="792" y2="185" stroke="#d1d4ce"/>
+<text x="441" y="188" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">48</text>
+<line x1="446" y1="269" x2="792" y2="269" stroke="#d1d4ce"/>
+<text x="441" y="272" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">24</text>
+<line x1="446" y1="352" x2="792" y2="352" stroke="#d1d4ce"/>
+<text x="441" y="355" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">0</text>
+<rect x="459" y="227" width="23" height="125" fill="#d89b35"><title>rvv read: 36 cycles</title></rect>
+<rect x="459" y="206" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="459" y="150" width="23" height="56" fill="#6b87ba"><title>rvv write: 16 cycles</title></rect>
+<rect x="490" y="269" width="23" height="83" fill="#d89b35"><title>matrix read: 24 cycles</title></rect>
+<rect x="490" y="259" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="490" y="203" width="23" height="56" fill="#6b87ba"><title>matrix write: 16 cycles</title></rect>
+<text x="486" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="486" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="541" y="349" width="23" height="3" fill="#d89b35"><title>rvv read: 1 cycles</title></rect>
+<rect x="541" y="328" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="541" y="325" width="23" height="3" fill="#6b87ba"><title>rvv write: 1 cycles</title></rect>
+<rect x="572" y="349" width="23" height="3" fill="#d89b35"><title>matrix read: 1 cycles</title></rect>
+<rect x="572" y="339" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="572" y="336" width="23" height="3" fill="#6b87ba"><title>matrix write: 1 cycles</title></rect>
+<text x="568" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="568" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="623" y="185" width="23" height="167" fill="#d89b35"><title>rvv read: 48 cycles</title></rect>
+<rect x="623" y="164" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="623" y="102" width="23" height="62" fill="#6b87ba"><title>rvv write: 18 cycles</title></rect>
+<rect x="654" y="255" width="23" height="97" fill="#d89b35"><title>matrix read: 28 cycles</title></rect>
+<rect x="654" y="245" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="654" y="186" width="23" height="59" fill="#6b87ba"><title>matrix write: 17 cycles</title></rect>
+<text x="650" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="650" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<rect x="705" y="307" width="23" height="45" fill="#d89b35"><title>rvv read: 13 cycles</title></rect>
+<rect x="705" y="286" width="23" height="21" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="705" y="276" width="23" height="10" fill="#6b87ba"><title>rvv write: 3 cycles</title></rect>
+<rect x="736" y="335" width="23" height="17" fill="#d89b35"><title>matrix read: 5 cycles</title></rect>
+<rect x="736" y="325" width="23" height="10" fill="#287f86"><title>matrix compute: 3 cycles</title></rect>
+<rect x="736" y="318" width="23" height="7" fill="#6b87ba"><title>matrix write: 2 cycles</title></rect>
+<text x="732" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="732" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<text x="459" y="384" font-family="Arial,sans-serif" font-size="8" fill="#38413e">RVV / Matrix bars per condition</text>
+<rect x="810" y="68" width="390" height="330" fill="none" stroke="#7c837d"/>
+<text x="820" y="89" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#202522">aligned / P4</text>
+<line x1="846" y1="102" x2="1192" y2="102" stroke="#d1d4ce"/>
+<text x="841" y="105" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">276</text>
+<line x1="846" y1="185" x2="1192" y2="185" stroke="#d1d4ce"/>
+<text x="841" y="188" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">184</text>
+<line x1="846" y1="269" x2="1192" y2="269" stroke="#d1d4ce"/>
+<text x="841" y="272" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">92</text>
+<line x1="846" y1="352" x2="1192" y2="352" stroke="#d1d4ce"/>
+<text x="841" y="355" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">0</text>
+<rect x="859" y="207" width="23" height="145" fill="#d89b35"><title>rvv read: 160 cycles</title></rect>
+<rect x="859" y="193" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="859" y="135" width="23" height="58" fill="#6b87ba"><title>rvv write: 64 cycles</title></rect>
+<rect x="890" y="236" width="23" height="116" fill="#d89b35"><title>matrix read: 128 cycles</title></rect>
+<rect x="890" y="222" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="890" y="164" width="23" height="58" fill="#6b87ba"><title>matrix write: 64 cycles</title></rect>
+<text x="886" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="886" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="941" y="349" width="23" height="3" fill="#d89b35"><title>rvv read: 3 cycles</title></rect>
+<rect x="941" y="335" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="941" y="334" width="23" height="1" fill="#6b87ba"><title>rvv write: 1 cycles</title></rect>
+<rect x="972" y="350" width="23" height="2" fill="#d89b35"><title>matrix read: 2 cycles</title></rect>
+<rect x="972" y="336" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="972" y="335" width="23" height="1" fill="#6b87ba"><title>matrix write: 1 cycles</title></rect>
+<text x="968" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="968" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="1023" y="178" width="23" height="174" fill="#d89b35"><title>rvv read: 192 cycles</title></rect>
+<rect x="1023" y="164" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="1023" y="102" width="23" height="62" fill="#6b87ba"><title>rvv write: 68 cycles</title></rect>
+<rect x="1054" y="222" width="23" height="130" fill="#d89b35"><title>matrix read: 144 cycles</title></rect>
+<rect x="1054" y="208" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="1054" y="146" width="23" height="62" fill="#6b87ba"><title>matrix write: 68 cycles</title></rect>
+<text x="1050" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="1050" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<rect x="1105" y="320" width="23" height="32" fill="#d89b35"><title>rvv read: 35 cycles</title></rect>
+<rect x="1105" y="306" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="1105" y="301" width="23" height="5" fill="#6b87ba"><title>rvv write: 5 cycles</title></rect>
+<rect x="1136" y="336" width="23" height="16" fill="#d89b35"><title>matrix read: 18 cycles</title></rect>
+<rect x="1136" y="322" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="1136" y="317" width="23" height="5" fill="#6b87ba"><title>matrix write: 5 cycles</title></rect>
+<text x="1132" y="364" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="1132" y="374" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<text x="859" y="384" font-family="Arial,sans-serif" font-size="8" fill="#38413e">RVV / Matrix bars per condition</text>
+<rect x="10" y="428" width="390" height="330" fill="none" stroke="#7c837d"/>
+<text x="20" y="449" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#202522">aligned / P8</text>
+<line x1="46" y1="462" x2="392" y2="462" stroke="#d1d4ce"/>
+<text x="41" y="465" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">276</text>
+<line x1="46" y1="545" x2="392" y2="545" stroke="#d1d4ce"/>
+<text x="41" y="548" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">184</text>
+<line x1="46" y1="629" x2="392" y2="629" stroke="#d1d4ce"/>
+<text x="41" y="632" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">92</text>
+<line x1="46" y1="712" x2="392" y2="712" stroke="#d1d4ce"/>
+<text x="41" y="715" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">0</text>
+<rect x="59" y="567" width="23" height="145" fill="#d89b35"><title>rvv read: 160 cycles</title></rect>
+<rect x="59" y="553" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="59" y="495" width="23" height="58" fill="#6b87ba"><title>rvv write: 64 cycles</title></rect>
+<rect x="90" y="596" width="23" height="116" fill="#d89b35"><title>matrix read: 128 cycles</title></rect>
+<rect x="90" y="582" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="90" y="524" width="23" height="58" fill="#6b87ba"><title>matrix write: 64 cycles</title></rect>
+<text x="86" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="86" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="141" y="709" width="23" height="3" fill="#d89b35"><title>rvv read: 3 cycles</title></rect>
+<rect x="141" y="695" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="141" y="694" width="23" height="1" fill="#6b87ba"><title>rvv write: 1 cycles</title></rect>
+<rect x="172" y="710" width="23" height="2" fill="#d89b35"><title>matrix read: 2 cycles</title></rect>
+<rect x="172" y="696" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="172" y="695" width="23" height="1" fill="#6b87ba"><title>matrix write: 1 cycles</title></rect>
+<text x="168" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="168" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="223" y="538" width="23" height="174" fill="#d89b35"><title>rvv read: 192 cycles</title></rect>
+<rect x="223" y="524" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="223" y="462" width="23" height="62" fill="#6b87ba"><title>rvv write: 68 cycles</title></rect>
+<rect x="254" y="582" width="23" height="130" fill="#d89b35"><title>matrix read: 144 cycles</title></rect>
+<rect x="254" y="568" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="254" y="506" width="23" height="62" fill="#6b87ba"><title>matrix write: 68 cycles</title></rect>
+<text x="250" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="250" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<rect x="305" y="680" width="23" height="32" fill="#d89b35"><title>rvv read: 35 cycles</title></rect>
+<rect x="305" y="666" width="23" height="14" fill="#287f86"><title>rvv compute: 16 cycles</title></rect>
+<rect x="305" y="661" width="23" height="5" fill="#6b87ba"><title>rvv write: 5 cycles</title></rect>
+<rect x="336" y="696" width="23" height="16" fill="#d89b35"><title>matrix read: 18 cycles</title></rect>
+<rect x="336" y="682" width="23" height="14" fill="#287f86"><title>matrix compute: 16 cycles</title></rect>
+<rect x="336" y="677" width="23" height="5" fill="#6b87ba"><title>matrix write: 5 cycles</title></rect>
+<text x="332" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="332" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<text x="59" y="744" font-family="Arial,sans-serif" font-size="8" fill="#38413e">RVV / Matrix bars per condition</text>
+<rect x="410" y="428" width="390" height="330" fill="none" stroke="#7c837d"/>
+<text x="420" y="449" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#202522">partial / P4</text>
+<line x1="446" y1="462" x2="792" y2="462" stroke="#d1d4ce"/>
+<text x="441" y="465" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">159</text>
+<line x1="446" y1="545" x2="792" y2="545" stroke="#d1d4ce"/>
+<text x="441" y="548" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">106</text>
+<line x1="446" y1="629" x2="792" y2="629" stroke="#d1d4ce"/>
+<text x="441" y="632" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">53</text>
+<line x1="446" y1="712" x2="792" y2="712" stroke="#d1d4ce"/>
+<text x="441" y="715" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">0</text>
+<rect x="459" y="599" width="23" height="113" fill="#d89b35"><title>rvv read: 72 cycles</title></rect>
+<rect x="459" y="580" width="23" height="19" fill="#287f86"><title>rvv compute: 12 cycles</title></rect>
+<rect x="459" y="486" width="23" height="94" fill="#6b87ba"><title>rvv write: 60 cycles</title></rect>
+<rect x="490" y="611" width="23" height="101" fill="#d89b35"><title>matrix read: 64 cycles</title></rect>
+<rect x="490" y="595" width="23" height="16" fill="#287f86"><title>matrix compute: 10 cycles</title></rect>
+<rect x="490" y="501" width="23" height="94" fill="#6b87ba"><title>matrix write: 60 cycles</title></rect>
+<text x="486" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="486" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="541" y="709" width="23" height="3" fill="#d89b35"><title>rvv read: 2 cycles</title></rect>
+<rect x="541" y="690" width="23" height="19" fill="#287f86"><title>rvv compute: 12 cycles</title></rect>
+<rect x="541" y="688" width="23" height="2" fill="#6b87ba"><title>rvv write: 1 cycles</title></rect>
+<rect x="572" y="710" width="23" height="2" fill="#d89b35"><title>matrix read: 1 cycles</title></rect>
+<rect x="572" y="694" width="23" height="16" fill="#287f86"><title>matrix compute: 10 cycles</title></rect>
+<rect x="572" y="692" width="23" height="2" fill="#6b87ba"><title>matrix write: 1 cycles</title></rect>
+<text x="568" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="568" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="623" y="580" width="23" height="132" fill="#d89b35"><title>rvv read: 84 cycles</title></rect>
+<rect x="623" y="561" width="23" height="19" fill="#287f86"><title>rvv compute: 12 cycles</title></rect>
+<rect x="623" y="462" width="23" height="99" fill="#6b87ba"><title>rvv write: 63 cycles</title></rect>
+<rect x="654" y="599" width="23" height="113" fill="#d89b35"><title>matrix read: 72 cycles</title></rect>
+<rect x="654" y="583" width="23" height="16" fill="#287f86"><title>matrix compute: 10 cycles</title></rect>
+<rect x="654" y="482" width="23" height="101" fill="#6b87ba"><title>matrix write: 64 cycles</title></rect>
+<text x="650" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="650" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<rect x="705" y="690" width="23" height="22" fill="#d89b35"><title>rvv read: 14 cycles</title></rect>
+<rect x="705" y="671" width="23" height="19" fill="#287f86"><title>rvv compute: 12 cycles</title></rect>
+<rect x="705" y="665" width="23" height="6" fill="#6b87ba"><title>rvv write: 4 cycles</title></rect>
+<rect x="736" y="698" width="23" height="14" fill="#d89b35"><title>matrix read: 9 cycles</title></rect>
+<rect x="736" y="682" width="23" height="16" fill="#287f86"><title>matrix compute: 10 cycles</title></rect>
+<rect x="736" y="674" width="23" height="8" fill="#6b87ba"><title>matrix write: 5 cycles</title></rect>
+<text x="732" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="732" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<text x="459" y="744" font-family="Arial,sans-serif" font-size="8" fill="#38413e">RVV / Matrix bars per condition</text>
+<rect x="810" y="428" width="390" height="330" fill="none" stroke="#7c837d"/>
+<text x="820" y="449" font-family="Arial,sans-serif" font-size="14" font-weight="700" fill="#202522">partial / P8</text>
+<line x1="846" y1="462" x2="1192" y2="462" stroke="#d1d4ce"/>
+<text x="841" y="465" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">153</text>
+<line x1="846" y1="545" x2="1192" y2="545" stroke="#d1d4ce"/>
+<text x="841" y="548" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">102</text>
+<line x1="846" y1="629" x2="1192" y2="629" stroke="#d1d4ce"/>
+<text x="841" y="632" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">51</text>
+<line x1="846" y1="712" x2="1192" y2="712" stroke="#d1d4ce"/>
+<text x="841" y="715" text-anchor="end" font-family="Arial,sans-serif" font-size="8" fill="#38413e">0</text>
+<rect x="859" y="594" width="23" height="118" fill="#d89b35"><title>rvv read: 72 cycles</title></rect>
+<rect x="859" y="584" width="23" height="10" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="859" y="486" width="23" height="98" fill="#6b87ba"><title>rvv write: 60 cycles</title></rect>
+<rect x="890" y="607" width="23" height="105" fill="#d89b35"><title>matrix read: 64 cycles</title></rect>
+<rect x="890" y="594" width="23" height="13" fill="#287f86"><title>matrix compute: 8 cycles</title></rect>
+<rect x="890" y="496" width="23" height="98" fill="#6b87ba"><title>matrix write: 60 cycles</title></rect>
+<text x="886" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="886" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="941" y="709" width="23" height="3" fill="#d89b35"><title>rvv read: 2 cycles</title></rect>
+<rect x="941" y="699" width="23" height="10" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="941" y="697" width="23" height="2" fill="#6b87ba"><title>rvv write: 1 cycles</title></rect>
+<rect x="972" y="710" width="23" height="2" fill="#d89b35"><title>matrix read: 1 cycles</title></rect>
+<rect x="972" y="697" width="23" height="13" fill="#287f86"><title>matrix compute: 8 cycles</title></rect>
+<rect x="972" y="695" width="23" height="2" fill="#6b87ba"><title>matrix write: 1 cycles</title></rect>
+<text x="968" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="968" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">0 cycles/batch</text>
+<rect x="1023" y="575" width="23" height="137" fill="#d89b35"><title>rvv read: 84 cycles</title></rect>
+<rect x="1023" y="565" width="23" height="10" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="1023" y="462" width="23" height="103" fill="#6b87ba"><title>rvv write: 63 cycles</title></rect>
+<rect x="1054" y="594" width="23" height="118" fill="#d89b35"><title>matrix read: 72 cycles</title></rect>
+<rect x="1054" y="581" width="23" height="13" fill="#287f86"><title>matrix compute: 8 cycles</title></rect>
+<rect x="1054" y="476" width="23" height="105" fill="#6b87ba"><title>matrix write: 64 cycles</title></rect>
+<text x="1050" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 GB/s</text>
+<text x="1050" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<rect x="1105" y="689" width="23" height="23" fill="#d89b35"><title>rvv read: 14 cycles</title></rect>
+<rect x="1105" y="679" width="23" height="10" fill="#287f86"><title>rvv compute: 6 cycles</title></rect>
+<rect x="1105" y="672" width="23" height="7" fill="#6b87ba"><title>rvv write: 4 cycles</title></rect>
+<rect x="1136" y="697" width="23" height="15" fill="#d89b35"><title>matrix read: 9 cycles</title></rect>
+<rect x="1136" y="684" width="23" height="13" fill="#287f86"><title>matrix compute: 8 cycles</title></rect>
+<rect x="1136" y="676" width="23" height="8" fill="#6b87ba"><title>matrix write: 5 cycles</title></rect>
+<text x="1132" y="724" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">64 GB/s</text>
+<text x="1132" y="734" text-anchor="middle" font-family="Arial,sans-serif" font-size="7" fill="#202522">1 cycles/batch</text>
+<text x="859" y="744" font-family="Arial,sans-serif" font-size="8" fill="#38413e">RVV / Matrix bars per condition</text>
+<rect x="34" y="800" width="12" height="12" fill="#d89b35"/><text x="52" y="810" font-family="Arial,sans-serif" font-size="11" fill="#202522">Read service cycles</text>
+<rect x="184" y="800" width="12" height="12" fill="#287f86"/><text x="202" y="810" font-family="Arial,sans-serif" font-size="11" fill="#202522">Compute cycles</text>
+<rect x="334" y="800" width="12" height="12" fill="#6b87ba"/><text x="352" y="810" font-family="Arial,sans-serif" font-size="11" fill="#202522">Write service cycles</text>
+<text x="520" y="810" font-family="Arial,sans-serif" font-size="11" fill="#202522">Component values are modeled serial cycles under assumptions; not latency or physical transfer behavior.</text>
+</svg>

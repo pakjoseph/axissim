@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="620" viewBox="0 0 1040 620">
+<title>Break-even additional unpriced SRAM energy budget</title>
+<desc>Arithmetic coefficient sensitivity of the M8.0 incremental unpriced SRAM energy threshold; values are not measured SRAM energy or statistical uncertainty.</desc>
+<metadata id="case-study-data">{"figure":"maximum additional unpriced SRAM energy budget under coefficient sensitivity","source_m8_manifest_sha256":"d48ca46fc9a68f5ca1e75f094434f2aa558b6190905660640174b9cc7e6eaf7f","source_study_json_sha256":"511872a288f159e5adaa2efc986bbebe21284c1b3cb0fe3ffa16e3c4234eab08","unit":"microjoules per 30-frame modeled observation","values":[{"case_id":"base","label":"Base","value_uj":"6.507600"},{"case_id":"dram_half","label":"DRAM 0.5\u00d7","value_uj":"3.549600"},{"case_id":"dram_double","label":"DRAM 2\u00d7","value_uj":"12.423600"},{"case_id":"dma_half","label":"DMA 0.5\u00d7","value_uj":"6.211800"},{"case_id":"dma_double","label":"DMA 2\u00d7","value_uj":"7.099200"}]}</metadata>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="520.0" y="42.0" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" fill="#24323a" text-anchor="middle" >Break-even budget for unpriced residency costs</text>
+<text x="520.0" y="72.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="400" fill="#51626c" text-anchor="middle" >Declared coefficient sensitivity · finite 30-frame run · arithmetic only</text>
+<line x1="105" y1="430.0" x2="1000" y2="430.0" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="435.0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >0</text>
+<line x1="105" y1="390.7" x2="1000" y2="390.7" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="395.7" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >2</text>
+<line x1="105" y1="351.4" x2="1000" y2="351.4" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="356.4" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >4</text>
+<line x1="105" y1="312.1" x2="1000" y2="312.1" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="317.1" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >6</text>
+<line x1="105" y1="272.9" x2="1000" y2="272.9" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="277.9" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >8</text>
+<line x1="105" y1="233.6" x2="1000" y2="233.6" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="238.6" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >10</text>
+<line x1="105" y1="194.3" x2="1000" y2="194.3" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="199.3" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >12</text>
+<line x1="105" y1="155.0" x2="1000" y2="155.0" stroke="#dce3e7" stroke-width="1"/>
+<text x="93.0" y="160.0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#64737b" text-anchor="end" >14</text>
+<line x1="105" y1="155" x2="105" y2="430" stroke="#63737c" stroke-width="1.5"/>
+<line x1="105" y1="430" x2="1000" y2="430" stroke="#63737c" stroke-width="1.5"/>
+<text x="28.0" y="292.5" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#40545f" text-anchor="middle" transform="rotate(-90 28 292.5)">Maximum incremental unpriced SRAM energy (µJ)</text>
+<rect x="141" y="302.2" width="98" height="127.8" rx="3" fill="#315a72" data-case="base" data-value="6.507600"/>
+<text x="190.0" y="293.2" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#315a72" text-anchor="middle" >6.5076</text>
+<text x="190.0" y="459.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#24323a" text-anchor="middle" >Base</text>
+<rect x="316" y="360.3" width="98" height="69.7" rx="3" fill="#6b8795" data-case="dram_half" data-value="3.549600"/>
+<text x="365.0" y="351.3" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#315a72" text-anchor="middle" >3.5496</text>
+<text x="365.0" y="459.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#24323a" text-anchor="middle" >DRAM 0.5×</text>
+<rect x="491" y="186.0" width="98" height="244.0" rx="3" fill="#6b8795" data-case="dram_double" data-value="12.423600"/>
+<text x="540.0" y="177.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#315a72" text-anchor="middle" >12.4236</text>
+<text x="540.0" y="459.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#24323a" text-anchor="middle" >DRAM 2×</text>
+<rect x="666" y="308.0" width="98" height="122.0" rx="3" fill="#6b8795" data-case="dma_half" data-value="6.211800"/>
+<text x="715.0" y="299.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#315a72" text-anchor="middle" >6.2118</text>
+<text x="715.0" y="459.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#24323a" text-anchor="middle" >DMA 0.5×</text>
+<rect x="841" y="290.6" width="98" height="139.4" rx="3" fill="#6b8795" data-case="dma_double" data-value="7.099200"/>
+<text x="890.0" y="281.6" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#315a72" text-anchor="middle" >7.0992</text>
+<text x="890.0" y="459.0" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600" fill="#24323a" text-anchor="middle" >DMA 2×</text>
+<text x="520.0" y="520.0" font-family="Arial,Helvetica,sans-serif" font-size="15" font-weight="600" fill="#24323a" text-anchor="middle" >Base: 6.507600 µJ total · 0.216920 µJ per completed frame on average</text>
+<text x="520.0" y="554.0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#596a73" text-anchor="middle" >The threshold covers all missing residency-related costs; no SRAM access or leakage cost is modeled.</text>
+<text x="520.0" y="580.0" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="400" fill="#596a73" text-anchor="middle" >Sensitivity points are not measured coefficients or empirical uncertainty bounds.</text>
+</svg>

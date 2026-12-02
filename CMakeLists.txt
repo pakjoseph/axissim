@@ -493,6 +493,8 @@ if(BUILD_TESTING)
                COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/weight_residency_break_even_tests.py
                        --source-root ${CMAKE_SOURCE_DIR}
                        --binary $<TARGET_FILE:axissim>)
+      add_test(NAME architecture_case_study_contract
+               COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/architecture_case_study_tests.py)
       add_test(NAME run_provenance_cli_contract
                COMMAND ${Python3_EXECUTABLE} ${CMAKE_SOURCE_DIR}/tests/run_provenance_e2e.py
                        --source-root ${CMAKE_SOURCE_DIR} --binary $<TARGET_FILE:axissim>)
